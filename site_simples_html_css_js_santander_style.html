@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meu Primeiro Site</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+    }
+
+    header {
+      background: #ec0000;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav {
+      background: #333;
+      display: flex;
+      justify-content: center;
+    }
+
+    nav a {
+      color: white;
+      padding: 14px 20px;
+      text-decoration: none;
+    }
+
+    nav a:hover {
+      background: #ec0000;
+    }
+
+    .container {
+      padding: 20px;
+      text-align: center;
+    }
+
+    button {
+      padding: 10px 20px;
+      background: #ec0000;
+      color: white;
+      border: none;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    button:hover {
+      background: #c40000;
+    }
+
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Meu Site Santander Style</h1>
+    <p>HTML, CSS e JavaScript</p>
+  </header>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Sobre</a>
+    <a href="#">Contato</a>
+  </nav>
+
+  <div class="container">
+    <h2>Bem-vindo!</h2>
+    <p>Este é meu primeiro site usando HTML, CSS e JavaScript.</p>
+    <button onclick="mostrarMensagem()">Clique aqui</button>
+  </div>
+
+  <footer>
+    <p>© 2026 - Criado por Roberto</p>
+  </footer>
+
+  <script>
+    function mostrarMensagem() {
+      alert("Parabéns! Você está aprendendo JavaScript 🚀");
+    }
+  </script>
+
+</body>
+</html>
